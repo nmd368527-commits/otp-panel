@@ -1,0 +1,6 @@
+{
+  "name": "NLOTP Relay",
+  "description": "Live OTP relay panel and tokenless public JSON API feed for Telegram OTP bots, compatible with nlotp_v13.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
